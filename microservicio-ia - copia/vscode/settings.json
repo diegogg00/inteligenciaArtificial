@@ -1,0 +1,16 @@
+{
+  "editor.tabSize": 2, // define cada nivel de indentacion, en este caso utilizara dos espacios
+  "editor.insertSpaces": true,
+  "files.eol": "\n",
+  "editor.formatOnSave": true,
+  
+// esta configuracion le dice a vs code que los archivos jsx deben taratarse como react con js esto activa ayudas especificas para react
+  "files.associations": {
+    "*.jsx": "javascriptreact"
+  },
+  // con esta configuracion podremos utilizar emmet(atajos para escribir HTML/CSS) dentro de archivos js y jsx
+  "emmet.includeLanguages": {
+    "javascript": "html",
+    "javascriptreact": "html"
+  }
+}

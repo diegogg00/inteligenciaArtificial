@@ -1,0 +1,6 @@
+{
+    // recomendations es una lista que visual recomienda instalar 
+  "recommendations": [
+    "ms-azuretools.vscode-docker"
+  ]
+}
